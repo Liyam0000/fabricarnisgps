@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "arnisgps",
+  "version": "${version}",
+  "name": "Arnis GPS",
+  "description": "GPS client-side pour les cartes générées par Arnis : position en temps réel sur une carte OpenStreetMap interactive.",
+  "license": "MIT",
+  "icon": "assets/arnisgps/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["fr.arnisgps.ArnisGpsMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
